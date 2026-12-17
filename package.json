@@ -9,6 +9,6 @@
   "author": "Eric London",
   "license": "ISC",
   "dependencies": {
-    "jsdom": "^31.0.1"
+    "jsdom": "^31.3.0"
   }
 }
